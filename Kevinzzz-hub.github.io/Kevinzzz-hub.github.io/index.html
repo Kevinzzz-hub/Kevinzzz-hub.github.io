@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>张宸恺 · 个人主页</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cinzel:wght@500;700&family=IM+Fell+English:ital@0;1&family=Noto+Serif+SC:wght@500;700;900&family=Anton&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bold, theatrical, a little absurd, never sloppy.
+   IDEA: an illuminated manuscript that a comic artist got hold of — gold leaf and vellum, cut into tilted panels.
+   PICTURE: the portrait in a gilded gothic arch on a magenta panel, a tooled halo turning behind it, sound effects around it.
+   COLOUR and TYPE: vellum, iron-gall ink, gold, magenta, lapis, a flash of acid green; blackletter, heavy Chinese serif, Cinzel labels, Anton numbers.
+   LAYOUT: hero panel, four seals, three chapters of work, chronicle, notes, about with photos, colophon. */
+:root{--vel:#f1e6cf;--vel2:#e8d9b8;--ink:#1b1218;--mut:#5d4b3f;--gold:#c9a227;--goldd:#7a560c;--mag:#e5007d;--lap:#1d3b8f;--acid:#c6e400;--teal:#0fa39b;
+--g:linear-gradient(135deg,#f8e597,#c9a227 38%,#7a560c 66%,#ecd06c);
+--serif:'Noto Serif SC',serif;--fell:'IM Fell English','Noto Serif SC',serif;--cap:'Cinzel','Noto Serif SC',serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--vel);color:var(--ink);font:17px/1.75 var(--fell);overflow-x:clip;background-image:radial-gradient(ellipse at 50% 40%,transparent 55%,rgba(120,80,30,.18)),radial-gradient(rgba(27,18,24,.05) 1px,transparent 1.3px);background-size:auto,9px 9px}
+img{display:block;max-width:100%}
+a{color:inherit}
+html[data-lang=zh] [lang=en],html[data-lang=en] [lang=zh]{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+
+/* top bar */
+header.top{position:sticky;top:0;z-index:30;background:rgba(241,230,207,.92);backdrop-filter:blur(8px);border-bottom:3px double var(--goldd)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;min-height:64px;padding-block:8px}
+.logo{font:400 32px/1 'UnifrakturMaguntia',serif;color:var(--mag);text-decoration:none}
+nav.links{display:flex;flex-wrap:wrap;gap:2px 22px;font:500 13px/1 var(--cap);letter-spacing:.12em}
+nav.links a{text-decoration:none;padding:10px 0}nav.links a:hover{color:var(--mag)}
+.langsw{display:inline-flex;align-items:center;gap:2px;border:2px solid var(--ink);border-radius:999px;padding:3px;background:var(--vel);box-shadow:3px 3px 0 var(--ink)}
+.langsw svg{margin:0 6px}
+.langsw button{font:700 13px/1 var(--cap);border:0;background:none;color:var(--ink);min-height:36px;min-width:52px;border-radius:999px;cursor:pointer}
+.langsw button[aria-pressed=true]{background:var(--mag);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--mag);color:#fff;border-bottom:6px solid var(--ink);isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(rgba(27,18,24,.22) 1.5px,transparent 1.8px) 0 0/12px 12px}
+.speed{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.28}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(48px,7vw,100px) clamp(64px,8vw,120px)}
+.tag{display:inline-block;font:700 13px/1.3 var(--cap);letter-spacing:.1em;background:var(--ink);color:var(--acid);padding:7px 12px;transform:rotate(-2deg)}
+h1.name{margin:.25em 0 0;font:900 clamp(78px,12vw,160px)/.95 var(--serif);letter-spacing:-.04em;color:transparent;background:var(--g);-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:3px var(--ink);filter:drop-shadow(7px 7px 0 var(--ink)) drop-shadow(6px 6px 0 var(--lap));transform:skewX(-7deg);transform-origin:left bottom}
+.latin{font:400 clamp(34px,4.4vw,58px)/1 'UnifrakturMaguntia',serif;color:var(--ink);margin-top:.15em;text-shadow:2px 2px 0 rgba(255,255,255,.35)}
+.bubble{position:relative;max-width:34em;margin:26px 0 0;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:26px 26px 26px 6px;padding:16px 20px;font:500 17px/1.7 var(--serif);box-shadow:6px 6px 0 var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;font:700 14px/1 var(--cap);letter-spacing:.06em;text-decoration:none;border:3px solid var(--ink);background:var(--vel);color:var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.btn.gold{background:var(--g);}
+.btn.ink{background:var(--ink);color:#fff}
+.altar{position:relative;justify-self:center;width:min(100%,380px);margin-top:40px}
+.halo{position:absolute;left:50%;top:-58px;width:132%;translate:-50% 0;z-index:0;animation:spin 60s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.arch{position:relative;z-index:1;padding:12px;background:var(--g);border-radius:200px 200px 6px 6px;box-shadow:0 0 0 3px var(--ink),14px 14px 0 var(--ink);transform:rotate(2deg);transition:transform .5s cubic-bezier(.2,1.3,.4,1)}
+.altar:hover .arch{transform:rotate(0) scale(1.02)}
+.arch .in{border-radius:190px 190px 2px 2px;overflow:hidden;aspect-ratio:3/4;border:3px solid var(--ink);background:var(--lap)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.plaque{position:relative;z-index:2;margin:-18px auto 0;width:max-content;max-width:100%;background:var(--ink);color:var(--gold);font:700 12px/1 var(--cap);letter-spacing:.2em;padding:10px 16px;border:2px solid var(--gold)}
+.sfx{position:absolute;z-index:3;font:900 clamp(40px,5vw,66px)/1 var(--serif);color:var(--acid);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--ink);animation:jolt 1.3s steps(2) infinite;pointer-events:none}
+@keyframes jolt{50%{translate:2px -3px}}
+.border-vine{display:block;width:100%;height:28px;background:var(--ink)}
+
+/* seals */
+.seals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:-46px;position:relative;z-index:2}
+.seal{background:var(--vel);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:18px 18px 16px;text-align:center;position:relative}
+.seal::before{content:"";position:absolute;inset:5px;border:1px solid var(--gold);pointer-events:none}
+.seal:nth-child(odd){transform:rotate(-1.2deg)}.seal:nth-child(even){transform:rotate(1deg)}
+.seal b{display:block;font:400 clamp(28px,4vw,46px)/1.05 'Anton',var(--serif);color:var(--ink);white-space:nowrap}
+.seal:nth-child(2) b{color:var(--mag)}.seal:nth-child(4) b{color:var(--lap)}
+.seal span{font:500 13px/1.4 var(--serif);color:var(--mut)}
+
+/* section heads */
+section.band{padding-top:clamp(64px,8vw,120px)}
+.head{text-align:center;margin-bottom:clamp(28px,4vw,48px)}
+.head .num{font:700 13px/1 var(--cap);letter-spacing:.3em;color:var(--mag)}
+.head h2{margin:.35em 0 0;font:900 clamp(34px,5vw,58px)/1.1 var(--serif);text-wrap:balance}
+.head h2 i{font:400 .78em/1 'UnifrakturMaguntia',serif;color:var(--lap);font-style:normal;margin-left:.2em}
+.orn{display:block;width:180px;height:18px;margin:12px auto 0}
+
+/* chapters */
+.chapter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,3vw,36px);margin-bottom:clamp(40px,5vw,64px);align-items:start}
+.chapter.flip .text{order:2}
+.panel{background:#fffaf0;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);position:relative;transition:transform .35s cubic-bezier(.2,1.3,.4,1),box-shadow .3s}
+.panel::before{content:"";position:absolute;inset:6px;border:1px solid var(--gold);pointer-events:none}
+.text.panel{padding:clamp(24px,3vw,38px);transform:rotate(-.6deg)}
+.chapter.flip .text.panel{transform:rotate(.6deg)}
+.panel:hover{transform:rotate(0) translate(-3px,-3px)!important;box-shadow:12px 12px 0 var(--ink)}
+.meta{font:700 12px/1.5 var(--cap);letter-spacing:.12em;color:var(--mag)}
+.chapter h3{margin:.4em 0 .5em;font:900 clamp(26px,3vw,36px)/1.2 var(--serif)}
+.chapter p{margin:0 0 .9em}
+.drop::first-letter{float:left;font:900 66px/.9 var(--serif);color:#fff;background:var(--lap);padding:10px 12px 8px;margin:6px 12px 0 0;border:3px solid var(--ink);box-shadow:0 0 0 3px var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.tags span{font:700 12px/1.4 var(--cap);border:2px solid var(--ink);padding:4px 10px;background:var(--vel)}
+.diff{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;border:3px solid var(--ink);margin:14px 0}
+.diff div{padding:6px 12px}.diff .h{background:var(--ink);color:var(--gold)}.diff .m{background:#ffd3e8;color:#7a0040}.diff .p{background:#e6f7b0;color:#2c4a00}
+details{border-top:2px dashed var(--goldd);margin-top:14px;padding-top:10px}
+summary{cursor:pointer;font:700 13px/1 var(--cap);letter-spacing:.08em;color:var(--lap);min-height:40px;display:flex;align-items:center}
+details ul{margin:8px 0 0;padding-left:1.2em}details li{margin-bottom:.5em}
+.big{font:400 clamp(56px,7vw,92px)/1 'Anton',sans-serif;color:var(--mag);-webkit-text-stroke:2px var(--ink);margin:8px 0}
+.big s{font-size:.5em;color:var(--mut);-webkit-text-stroke:0;margin-right:.25em}
+
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shot{all:unset;cursor:zoom-in;position:relative;overflow:hidden;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);background:#000;aspect-ratio:4/3;transition:transform .3s cubic-bezier(.2,1.3,.4,1)}
+.shot:nth-child(3n+1){transform:rotate(-1.4deg)}.shot:nth-child(3n+2){transform:rotate(1deg)}.shot:nth-child(3n){transform:rotate(-.6deg)}
+.shot:hover{transform:rotate(0) scale(1.04);z-index:2}
+.shot.hero-shot{grid-column:1/-1;aspect-ratio:16/10}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot.hero-shot img{object-position:50% 42%}
+.shot span{position:absolute;left:8px;bottom:8px;font:700 12px/1.3 var(--cap);background:var(--ink);color:var(--gold);padding:4px 8px}
+.shot.contain{background:#fff;aspect-ratio:auto}.shot.contain img{object-fit:contain}
+.shot .sfx{font-size:40px;right:10px;top:8px}
+
+.pipe{display:grid;gap:12px;font:700 13px/1.35 var(--cap);text-align:center}
+.pipe>div{border:3px solid var(--ink);background:#fffaf0;padding:14px;box-shadow:5px 5px 0 var(--ink)}
+.pipe .lanes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;border:0;background:none;padding:0;box-shadow:none}
+.pipe .lanes div{border:3px solid var(--ink);background:var(--vel);padding:16px 6px;display:flex;flex-direction:column;gap:4px;box-shadow:4px 4px 0 var(--ink)}
+.pipe .lanes .hi{background:var(--mag);color:#fff;transform:rotate(-3deg) scale(1.06)}
+.pipe small{font:500 11px/1.3 var(--serif)}
+.pipe .arrow{border:0;box-shadow:none;background:none;padding:0;font:900 22px/1 var(--serif);color:var(--mag)}
+.pipe .out{background:var(--ink);color:var(--gold)}
+
+/* photo piles: overlapping, draggable */
+.pile{position:relative;aspect-ratio:var(--ar,1.2);touch-action:pan-y}
+.ph{all:unset;position:absolute;left:var(--x);top:var(--y);width:var(--w);cursor:grab;border:6px solid #fffaf0;outline:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#fffaf0;transform:translate(var(--dx,0px),var(--dy,0px)) rotate(var(--r,0deg));transition:transform .35s cubic-bezier(.2,1.3,.4,1),box-shadow .3s;user-select:none;-webkit-user-select:none;touch-action:none}
+.ph img{width:100%;aspect-ratio:var(--a,4/5);object-fit:cover;object-position:var(--p,50% 40%);pointer-events:none;-webkit-user-drag:none}
+.ph:hover{transform:translate(var(--dx,0px),var(--dy,0px)) rotate(0deg) scale(1.04);box-shadow:14px 14px 0 var(--ink)}
+.ph.drag{cursor:grabbing;transition:none;transform:translate(var(--dx,0px),var(--dy,0px)) rotate(0deg) scale(1.06);box-shadow:18px 18px 0 var(--ink)}
+.ph.gold{border-color:#e9cf6a}
+.ph .sfx{font-size:38px;right:-14px;top:-22px;rotate:-10deg}
+.hint{font:italic 15px/1.4 var(--fell);color:var(--mut);text-align:center;margin:10px 0 0}
+/* chronicle */
+.chron{max-width:860px;margin:0 auto;position:relative;padding-left:96px}
+.chron::before{content:"";position:absolute;left:38px;top:10px;bottom:10px;width:4px;background:var(--ink)}
+.ev{position:relative;margin-bottom:22px;background:#fffaf0;border:3px solid var(--ink);padding:14px 18px;box-shadow:5px 5px 0 var(--ink)}
+.ev .rn{position:absolute;left:-96px;top:4px;width:80px;height:80px;border-radius:50%;background:var(--g);border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;font:700 14px/1.1 var(--cap);text-align:center;color:var(--ink)}
+.ev.now .rn{background:var(--mag);color:#fff}
+.ev p{margin:0}
+.ev time{font:700 12px/1 var(--cap);letter-spacing:.12em;color:var(--mag)}
+
+/* notes, about */
+.folios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.folio{display:flex;flex-direction:column;gap:12px;text-decoration:none;padding:26px 24px}
+.folio:nth-child(1){transform:rotate(-1deg)}.folio:nth-child(2){transform:rotate(.8deg)}.folio:nth-child(3){transform:rotate(-.4deg)}
+.folio h4{margin:0;font:900 21px/1.4 var(--serif)}
+.folio .meta{color:var(--lap)}
+.folio .soon{margin-top:auto;font:italic 15px/1.4 var(--fell);color:var(--mut)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.box{padding:28px}
+.box h3{margin:0 0 12px;font:900 22px/1.3 var(--serif)}
+.box ul{margin:0;padding-left:1.15em}.box li{margin-bottom:.55em}
+.sub{font:900 24px/1.3 var(--serif);margin:52px 0 18px;display:flex;align-items:center;gap:14px}
+.sub::after{content:"";flex:1;height:3px;background:var(--ink)}
+.duo{grid-template-columns:repeat(2,minmax(0,1fr))}.duo .shot{aspect-ratio:3/2}
+.life{grid-template-columns:repeat(4,minmax(0,1fr))}.life .shot{aspect-ratio:3/4}
+
+/* colophon */
+footer{margin-top:clamp(72px,9vw,128px);background:var(--ink);color:var(--vel);border-top:6px solid var(--gold)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;padding-block:48px;align-items:end}
+footer h2{margin:0;font:400 clamp(36px,5vw,60px)/1 'UnifrakturMaguntia',serif;color:var(--gold)}
+footer p{margin:.6em 0 0;color:#cbbfa8}
+footer .contact{font:700 13px/2 var(--cap);letter-spacing:.06em;text-align:right}
+footer .contact a{color:var(--acid)}
+.knight{display:block;width:96px;height:64px;margin-top:20px;animation:ride 10s linear infinite}
+@keyframes ride{0%{translate:0 0}48%{translate:min(60vw,560px) 0;scale:1 1}50%{translate:min(60vw,560px) 0;scale:-1 1}98%{translate:0 0;scale:-1 1}100%{scale:1 1}}
+
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1200px)}
+dialog::backdrop{background:rgba(27,18,24,.88)}
+dialog img{max-height:80vh;width:auto;margin:0 auto;border:4px solid var(--gold)}
+dialog p{color:#fff;text-align:center;font:500 15px/1.5 var(--serif)}
+dialog .x{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);background:var(--acid);font:900 22px/1 var(--serif);cursor:pointer}
+
+.reveal{opacity:0;translate:0 30px;transition:opacity .7s,translate .7s cubic-bezier(.2,1,.3,1)}
+.reveal.in{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;translate:0 0}}
+@media (max-width:900px){.hero .wrap,.chapter,footer .wrap{grid-template-columns:minmax(0,1fr)}.chapter.flip .text{order:0}.seals{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-30px}.folios,.cols,.duo{grid-template-columns:minmax(0,1fr)}.life{grid-template-columns:repeat(2,minmax(0,1fr))}footer .contact{text-align:left}.altar{width:min(78%,340px)}}
+@media (max-width:600px){.pile{aspect-ratio:var(--arm,1)}.ph{width:min(calc(var(--w) * 1.25),100%);left:min(var(--x),calc(100% - var(--w) * 1.25));border-width:4px;box-shadow:5px 5px 0 var(--ink)}.ph .sfx{font-size:28px;right:-2px;top:-18px}}
+@media (max-width:560px){nav.links{display:none}.chron{padding-left:72px}.chron::before{left:26px}.ev .rn{left:-72px;width:58px;height:58px;font-size:11px}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.pipe .lanes{grid-template-columns:repeat(2,minmax(0,1fr))}h1.name{-webkit-text-stroke:2px var(--ink)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="wrap">
+<a class="logo" href="#top" aria-label="回到顶部">C·Z</a>
+<nav class="links" aria-label="页面导航">
+<a href="#work"><span lang="zh">作品</span><span lang="en">WORK</span></a>
+<a href="#chronicle"><span lang="zh">编年</span><span lang="en">CHRONICLE</span></a>
+<a href="#notes"><span lang="zh">手记</span><span lang="en">NOTES</span></a>
+<a href="#about"><span lang="zh">关于</span><span lang="en">ABOUT</span></a>
+</nav>
+<div class="langsw" role="group" aria-label="语言 / Language">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>
+<button data-l="zh" aria-pressed="true">中文</button><button data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<svg class="speed" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true"><g stroke="#1b1218" stroke-width="5"><line x1="1200" y1="0" x2="0" y2="800"/><line x1="1200" y1="110" x2="120" y2="800"/><line x1="1200" y1="240" x2="320" y2="800"/><line x1="1080" y1="0" x2="0" y2="700"/><line x1="930" y1="0" x2="0" y2="590"/><line x1="1200" y1="400" x2="560" y2="800"/><line x1="760" y1="0" x2="0" y2="470"/></g></svg>
+<div class="wrap">
+<div class="reveal">
+<span class="tag"><span lang="zh">第一卷 · 四川大学 · 软件工程</span><span lang="en">VOLUME I · SICHUAN UNIVERSITY · SOFTWARE ENGINEERING</span></span>
+<h1 class="name">张宸恺</h1>
+<div class="latin">Chenkai Zhang</div>
+<p class="bubble"><span lang="zh">我做能在真实世界里跑起来的 AI：从读懂表格和图片的多模态 PDF 问答，到一台走在老人前方、为他们引路的机器人。我把 AI 当队友，用任务说明和交接文档，把一件事一版一版推到能交付。</span><span lang="en">I build AI that works outside the notebook: a multimodal PDF question-answering system that reads tables and figures, and a robot that walks ahead of older adults to guide them. I treat AI as a teammate and push each project forward one version at a time.</span></p>
+<div class="cta">
+<a class="btn gold" href="#work"><span lang="zh">翻开作品</span><span lang="en">Open the work</span></a>
+<a class="btn" href="assets/CV_ZhangChenkai_CN.pdf" lang="zh">简历 PDF</a><a class="btn" href="assets/CV_ZhangChenkai_EN.pdf" lang="en">CV (PDF)</a>
+<a class="btn ink" href="https://github.com/Kevinzzz-hub">GitHub ↗</a>
+</div>
+</div>
+<figure class="altar reveal" style="margin-bottom:0">
+<svg class="halo" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="146" fill="#f8e597" stroke="#1b1218" stroke-width="3"/><circle cx="150" cy="150" r="132" fill="none" stroke="#7a560c" stroke-width="4" stroke-dasharray="2 9"/><circle cx="150" cy="150" r="118" fill="none" stroke="#1b1218" stroke-width="1.5"/><g stroke="#c9a227" stroke-width="3">
+<path d="M150 6v26M150 268v26M6 150h26M268 150h26M48 48l18 18M234 234l18 18M48 252l18-18M234 66l18-18"/></g></svg>
+<div class="sfx" style="left:-46px;top:2%;rotate:-14deg">嗡——</div>
+<div class="arch"><div class="in"><img src="assets/portrait.jpg" alt="张宸恺"></div></div>
+<figcaption class="plaque">SANCTUS · INGENIARIUS</figcaption>
+</figure>
+</div>
+</section>
+
+<div class="wrap">
+<div class="seals reveal">
+<div class="seal"><b>3.81</b><span lang="zh">GPA / 4.00 · 均分 89.59</span><span lang="en">GPA / 4.00</span></div>
+<div class="seal"><b>71→86%</b><span lang="zh">华为多模态问答准确率</span><span lang="en">Huawei RAG accuracy</span></div>
+<div class="seal"><b>v13</b><span lang="zh">LUXARA 固件改写次数</span><span lang="en">LUXARA firmware rewrites</span></div>
+<div class="seal"><b lang="zh">全国一等</b><b lang="en">1st</b><span lang="zh">全国大学生物联网设计竞赛</span><span lang="en">National IoT Design Competition</span></div>
+</div>
+
+<section class="band" id="work">
+<div class="head"><div class="num">LIBER OPERUM</div><h2><span lang="zh">四章作品</span><span lang="en">Four chapters</span><i>Opera</i></h2>
+<svg class="orn" viewBox="0 0 180 18" aria-hidden="true"><path d="M0 9h70M110 9h70" stroke="#1b1218" stroke-width="2"/><path d="M90 1l8 8-8 8-8-8z" fill="#e5007d" stroke="#1b1218" stroke-width="2"/><circle cx="74" cy="9" r="3" fill="#c9a227"/><circle cx="106" cy="9" r="3" fill="#c9a227"/></svg></div>
+
+<article class="chapter">
+<div class="text panel reveal">
+<div class="meta">CAPITULUM I · NUS 2026.07 · <span lang="zh">负责人 / 系统集成 · 团队一等奖</span><span lang="en">LEAD / SYSTEM INTEGRATION · FIRST PRIZE</span></div>
+<h3><span lang="zh">LUXARA：走在老人前面的机器</span><span lang="en">LUXARA: the robot that walks ahead</span></h3>
+<p class="drop" lang="zh">它为新加坡的老人而造，行驶在使用者前方：后置摄像头确认老人跟上，前置视觉和超声波感知路况，老人失衡或跌倒时声光报警。深度学习放在 Mac，Arduino 永远握着最后的停车权。</p>
+<p class="drop" lang="en">Built for older adults in Singapore, it drives in front of the user: a rear camera checks they keep up, front vision and ultrasound watch the path, and lights and sound respond to a fall. Deep learning runs on a Mac; the Arduino always keeps the last word on stopping.</p>
+<div class="diff"><div class="h">@@ v04 → v05 @@</div><div class="m">- <span lang="zh">三路超声波（串扰误停）</span><span lang="en">three ultrasonic sensors (cross-talk)</span></div><div class="p">+ <span lang="zh">单路硬停 + 视觉判断语义风险</span><span lang="en">one hard-stop sensor + vision for hazards</span></div><div class="h">@@ v12 → v13 @@</div><div class="m">- <span lang="zh">计时转向</span><span lang="en">timed turns</span></div><div class="p">+ <span lang="zh">霍尔计数反馈转向</span><span lang="en">Hall-encoder feedback turns</span></div></div>
+<div class="tags"><span>Arduino Mega</span><span>Raspberry Pi 5</span><span>YOLO11n</span><span>Flask</span><span>DeepSeek</span></div>
+<details><summary><span lang="zh">展开：我具体做了什么 ↓</span><span lang="en">What I did ↓</span></summary>
+<ul lang="zh"><li>设计 Mac / 树莓派 / Arduino 三层架构，打通双路 RTSP 视频、ToF 测距、Flask 控制台与串口桥接。</li><li>多级失联保护：串口握手、心跳、400 ms 遥控租约、500 ms 超时停车，9 级运动指令优先级。</li><li>训练五类猫品种 YOLO 分类器；把队友训练的路径检测模型（动作准确率 83.9%）先用影子模式验证再上车。</li><li>用结构化任务说明和交接文档组织多轮 AI 协作，三周完成整车集成。</li></ul>
+<ul lang="en"><li>Designed the Mac / Raspberry Pi / Arduino architecture with dual RTSP video, ToF ranging, a Flask console and a serial bridge.</li><li>Layered fail-safes: handshake, heartbeats, a 400 ms control lease, 500 ms timeout and a 9-level motion priority.</li><li>Trained a five-breed cat classifier; validated a teammate's path detector (83.9% action accuracy) in shadow mode first.</li><li>Ran AI-assisted development with task specs and handover notes; integrated the robot in three weeks.</li></ul>
+<p><a href="https://github.com/Kevinzzz-hub/RobotCar-NUS-2026">GitHub · RobotCar-NUS-2026 ↗</a></p>
+</details>
+</div>
+<div><div class="pile reveal" style="--ar:0.95;--arm:0.85"><button class="ph" style="--x:2%;--y:4%;--w:46%;--r:-5deg;--a:3/4;--p:50% 30%" aria-label="放大查看：NUS 现场演示"><img src="assets/luxara_demo.jpg" alt="NUS 现场演示" loading="lazy" draggable="false"></button><button class="ph" style="--x:44%;--y:0%;--w:54%;--r:4deg;--a:16/10;--p:50% 50%" aria-label="放大查看：控制台实时识别"><img src="assets/dashboard_live_yolo.jpg" alt="控制台实时识别" loading="lazy" draggable="false"></button><button class="ph" style="--x:40%;--y:46%;--w:34%;--r:-3deg;--a:4/5;--p:50% 28%" aria-label="放大查看：调试中"><img src="assets/luxara_coding.jpg" alt="调试中" loading="lazy" draggable="false"></button><button class="ph" style="--x:0%;--y:62%;--w:38%;--r:4deg;--a:3/2;--p:50% 60%" aria-label="放大查看：NUS 暑期项目颁奖典礼"><img src="assets/nus_ceremony.jpg" alt="NUS 暑期项目颁奖典礼" loading="lazy" draggable="false"></button><button class="ph gold" style="--x:66%;--y:36%;--w:33%;--r:6deg;--a:3/4;--p:50% 40%" aria-label="放大查看：LUXARA 实车"><img src="assets/luxara_robot.jpg" alt="LUXARA 实车" loading="lazy" draggable="false"><span class="sfx" aria-hidden="true">咔嗒</span></button></div><p class="hint"><span lang="zh">照片可以拖动，点一下放大</span><span lang="en">Drag the photos around; tap one to enlarge</span></p></div>
+</article>
+
+<article class="chapter flip">
+<div class="text panel reveal">
+<div class="meta">CAPITULUM II · 2026 · <span lang="zh">进行中 · 项目开发</span><span lang="en">ONGOING · DEVELOPER</span></div>
+<h3><span lang="zh">华为 Massive Storage：看见 PDF 里的图</span><span lang="en">Huawei Massive Storage: seeing the figures in a PDF</span></h3>
+<p class="drop" lang="zh">多模态 PDF 智能问答。文本、表格、图片、公式四路检索，补上结构化证据、原图和视觉复核，专治"漏图"和"表格错读"。首轮综合第 2，进入决赛。</p>
+<p class="drop" lang="en">Multimodal PDF question answering: retrieval across text, tables, figures and formulas, with structured evidence and visual checks to fix missed figures and misread tables. Second overall in round one; now in the final.</p>
+<div class="big"><s>71%</s>86%</div>
+<div class="tags"><span>RAG-Anything</span><span>LightRAG</span><span>MinerU</span><span lang="zh">170 项离线测试</span><span lang="en">170 offline tests</span></div>
+</div>
+<div class="pipe reveal" aria-label="多模态检索流程示意">
+<div>PDF</div><div class="arrow" aria-hidden="true">↓</div>
+<div class="lanes"><div><span lang="zh">文本</span><span lang="en">Text</span></div><div><span lang="zh">表格</span><span lang="en">Tables</span></div><div class="hi"><span lang="zh">图片</span><span lang="en">Figures</span><small lang="zh">补上漏图</small><small lang="en">no missed figures</small></div><div><span lang="zh">公式</span><span lang="en">Formulas</span></div></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div><span lang="zh">结构化证据 · 原图视觉复核 · 重排</span><span lang="en">Structured evidence · visual check · rerank</span></div><div class="arrow" aria-hidden="true">↓</div>
+<div class="out"><span lang="zh">带引用的答案</span><span lang="en">An answer with citations</span></div>
+</div>
+</article>
+
+<article class="chapter">
+<div class="text panel reveal">
+<div class="meta">CAPITULUM III · 2026.08 · <span lang="zh">项目成员 · 全国一等奖</span><span lang="en">TEAM MEMBER · NATIONAL FIRST PRIZE</span></div>
+<h3><span lang="zh">鱼水知擎：看得懂鱼的养殖系统</span><span lang="en">Luminous: an aquaculture system that can read the fish</span></h3>
+<p class="drop" lang="zh">一套云端智能水族养殖系统：传感器盯着水质，摄像头盯着鱼。我负责视觉那一块，用 YOLOv8 识别鱼的品种和生理状态，结果接进团队的微信小程序，和水质的实时、历史数据放在一起看。项目获 2026 全国大学生物联网设计竞赛全国一等奖。</p>
+<p class="drop" lang="en">A cloud-connected aquaculture system: sensors watch the water, cameras watch the fish. I owned the vision part, using YOLOv8 to recognise species and physical condition and feeding the results into the team's WeChat mini-program next to live and historical water data. It won National First Prize at the 2026 National Undergraduate IoT Design Competition.</p>
+<div class="tags"><span>YOLOv8</span><span lang="zh">微信小程序</span><span lang="en">WeChat mini-program</span><span>IoT</span></div>
+</div>
+<div class="pile reveal" style="--ar:1.4;--arm:1.25">
+<button class="ph gold" style="--x:4%;--y:6%;--w:88%;--r:-2deg;--a:3/2;--p:50% 45%" aria-label="放大查看：全国大学生物联网设计竞赛一等奖颁奖"><img src="assets/iot_award.jpg" alt="全国大学生物联网设计竞赛一等奖颁奖" loading="lazy" draggable="false"><span class="sfx" aria-hidden="true">叮！</span></button>
+</div>
+</article>
+
+<article class="chapter flip">
+<div class="text panel reveal">
+<div class="meta">CAPITULUM IV · 2024.09 – 2025.09 · <span lang="zh">项目负责人 · 省级大创结项</span><span lang="en">PROJECT LEAD · PROVINCIAL PROJECT</span></div>
+<h3><span lang="zh">可控革巨变：把实验室材料算成一门生意</span><span lang="en">Collagen valorization: turning a lab material into a business</span></h3>
+<p class="drop" lang="zh">围绕胶原基木材胶黏剂和叶面肥，带 4 人团队做产业链研究和单元经济模型。AI 起草调研，人来核验取舍；用 Python 算出单位成本、利润和回本周期，设计技术入股、授权、代工和销售路径。</p>
+<p class="drop" lang="en">With a team of four, I studied the value chain for collagen-based wood adhesives and foliar fertilizer and built unit-economics models. AI drafted the research and people checked it; Python worked out cost, profit and payback.</p>
+<div class="tags"><span>Python</span><span>Matplotlib</span><span lang="zh">行业研究</span><span lang="en">Industry research</span></div>
+</div>
+<div class="pile reveal" style="--ar:1.6;--arm:1.5"><button class="ph" style="--x:4%;--y:10%;--w:92%;--r:-2deg;--a:1280/676;--p:50% 50%" aria-label="放大查看：剪切强度测定与胶合板制备的实验记录"><img src="assets/collagen_lab.jpg" alt="剪切强度测定与胶合板制备的实验记录" loading="lazy" draggable="false"></button></div>
+</article>
+</section>
+
+<section class="band" id="chronicle">
+<div class="head"><div class="num">CHRONICA</div><h2><span lang="zh">编年</span><span lang="en">Chronicle</span></h2></div>
+<div class="chron">
+<div class="ev now reveal"><span class="rn">XII<br>2026</span><time>2026.12</time><p lang="zh">华为 Massive Storage 决赛，结果待书。</p><p lang="en">Huawei Massive Storage final; result to be written.</p></div>
+<div class="ev reveal"><span class="rn">VIII<br>2026</span><time>2026.08</time><p lang="zh">「鱼水知擎」获全国大学生物联网设计竞赛全国一等奖。</p><p lang="en">Luminous wins National First Prize at the National Undergraduate IoT Design Competition.</p></div>
+<div class="ev reveal"><span class="rn">VII<br>2026</span><time>2026.07</time><p lang="zh">LUXARA 获 NUS 机器人与深度学习暑期项目团队一等奖；Robotics 个人成绩 A。</p><p lang="en">LUXARA wins Team First Prize at the NUS Robotics and Deep Learning workshop; Robotics grade A.</p></div>
+
+<div class="ev reveal"><span class="rn">IX<br>2025</span><time>2025.09</time><p lang="zh">转入软件工程；含铬胶原项目以省级大创创业类结项。</p><p lang="en">Moved to Software Engineering; the collagen project completed at provincial level.</p></div>
+<div class="ev reveal"><span class="rn">2025</span><time>2025</time><p lang="zh">第六届华数杯三等奖；校级二等奖学金。</p><p lang="en">Third Prize, 6th Huashu Cup; Second-Class Scholarship.</p></div>
+<div class="ev reveal"><span class="rn">IX<br>2024</span><time>2024.09</time><p lang="zh">进入四川大学，故事开始。</p><p lang="en">Arrived at Sichuan University. The story begins.</p></div>
+</div>
+</section>
+
+<section class="band" id="notes">
+<div class="head"><div class="num">MARGINALIA</div><h2><span lang="zh">手记</span><span lang="en">Notes</span></h2></div>
+<div class="folios">
+<a class="folio panel reveal" href="#notes"><span class="meta"><span lang="zh">AI 协作</span><span lang="en">AI COLLABORATION</span></span><h4><span lang="zh">写给下一位 AI 的交接文档：三周做完一台机器人</span><span lang="en">A handover note for the next AI: a robot in three weeks</span></h4><span class="soon"><span lang="zh">正在写</span><span lang="en">Being written</span></span></a>
+<a class="folio panel reveal" href="#notes"><span class="meta"><span lang="zh">硬件</span><span lang="en">HARDWARE</span></span><h4><span lang="zh">为什么我们把三路超声波退回成一路</span><span lang="en">Why we went from three ultrasonic sensors back to one</span></h4><span class="soon"><span lang="zh">正在写</span><span lang="en">Being written</span></span></a>
+<a class="folio panel reveal" href="#notes"><span class="meta">RAG</span><h4><span lang="zh">71% → 86%：多模态 RAG 里那些看不见的图</span><span lang="en">71% → 86%: the figures a RAG system cannot see</span></h4><span class="soon"><span lang="zh">正在写</span><span lang="en">Being written</span></span></a>
+</div>
+</section>
+
+<section class="band" id="about">
+<div class="head"><div class="num">DE AUCTORE</div><h2><span lang="zh">关于作者</span><span lang="en">About the author</span></h2></div>
+<div class="cols">
+<div class="box panel reveal"><h3><span lang="zh">我会的</span><span lang="en">Skills</span></h3><ul lang="zh"><li>Python，C / Java 基础；Arduino、Raspberry Pi / Linux、Flask</li><li>多模态 RAG（RAG-Anything / LightRAG / MinerU）；YOLO 训练与 NCNN 部署</li><li>AI 协作：ChatGPT、Codex、Claude、Cursor、WorkBuddy；按场景选用 DeepSeek、通义千问 API</li><li>CET-6；NUS 全英文 Robotics 课程 A，项目英文主讲</li></ul><ul lang="en"><li>Python, basic C/Java; Arduino, Raspberry Pi/Linux, Flask</li><li>Multimodal RAG (RAG-Anything, LightRAG, MinerU); YOLO training and NCNN deployment</li><li>AI tools: ChatGPT, Codex, Claude, Cursor, WorkBuddy; DeepSeek and Qwen APIs</li><li>CET-6; A in the English-taught NUS Robotics course</li></ul></div>
+<div class="box panel reveal"><h3><span lang="zh">荣誉</span><span lang="en">Honours</span></h3><ul lang="zh"><li>2026 全国大学生物联网设计竞赛全国一等奖（鱼水知擎）</li><li>2026 NUS 机器人与深度学习团队一等奖</li><li>2025 第六届华数杯三等奖</li><li>校级二等奖学金、单项三等奖学金</li><li>校学生会宣传部副部长，主持 2025 年校创就年会</li></ul><ul lang="en"><li>2026 National First Prize, IoT Design Competition (Luminous)</li><li>2026 Team First Prize, NUS Robotics &amp; Deep Learning</li><li>2025 Third Prize, 6th Huashu Cup</li><li>Second-Class and Individual Scholarships</li><li>Deputy Head of Student Union Publicity; hosted the 2025 annual event</li></ul></div>
+</div>
+<h3 class="sub"><span lang="zh">实验室之外</span><span lang="en">Off the clock</span></h3>
+<div class="pile reveal" style="--ar:1.6;--arm:1.3"><button class="ph" style="--x:0%;--y:8%;--w:40%;--r:-6deg;--a:4/3;--p:50% 45%" aria-label="放大查看：在新加坡星耀樟宜"><img src="assets/life_jewel.jpg" alt="在新加坡星耀樟宜" loading="lazy" draggable="false"></button><button class="ph gold" style="--x:30%;--y:0%;--w:30%;--r:3deg;--a:4/5;--p:58% 30%" aria-label="放大查看：西装镜前自拍"><img src="assets/life_mirror.jpg" alt="西装镜前自拍" loading="lazy" draggable="false"></button><button class="ph" style="--x:56%;--y:14%;--w:26%;--r:-4deg;--a:3/4;--p:50% 30%" aria-label="放大查看：夜晚的河边"><img src="assets/life_night.jpg" alt="夜晚的河边" loading="lazy" draggable="false"></button><button class="ph" style="--x:72%;--y:44%;--w:27%;--r:7deg;--a:4/5;--p:55% 40%" aria-label="放大查看：红棕色头发的自拍"><img src="assets/life_selfie_red.jpg" alt="红棕色头发的自拍" loading="lazy" draggable="false"></button></div>
+</section>
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<div>
+<h2>Explicit liber primus</h2>
+<p lang="zh">第一卷至此。下一卷，从华为决赛写起。</p><p lang="en">Here ends the first volume. The next begins with the Huawei final.</p>
+<svg class="knight" viewBox="0 0 96 64" role="img" aria-label="页边小画：骑士骑着小机器车"><g stroke="#f1e6cf" stroke-width="2" fill="none"><rect x="12" y="34" width="54" height="16" rx="3" fill="#1d3b8f"/><circle cx="23" cy="54" r="7" fill="#c9a227"/><circle cx="56" cy="54" r="7" fill="#c9a227"/><path d="M38 34V16"/><circle cx="38" cy="11" r="6" fill="#f1e6cf"/><path d="M38 22l36-8 14-4"/><path d="M38 16V4l12 4-12 4" fill="#e5007d"/></g></svg>
+</div>
+<div class="contact">
+<div>© MMXXVI 张宸恺 · CHENKAI ZHANG</div>
+<div><a href="mailto:chenkaizhang26@gmail.com">chenkaizhang26@gmail.com</a></div>
+<div><a href="https://github.com/Kevinzzz-hub">github.com/Kevinzzz-hub</a></div>
+</div>
+</div>
+</footer>
+
+<dialog id="lb" aria-label="图片预览"><button class="x" id="lb-x" aria-label="关闭">×</button><img id="lb-img" alt=""><p id="lb-cap"></p></dialog>
+
+<script>
+{
+const root = document.documentElement;
+const load = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const langBtns = [...document.querySelectorAll('[data-l]')];
+function setLang(l, remember) {
+  root.dataset.lang = l; root.lang = l === 'zh' ? 'zh-CN' : 'en';
+  langBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+  document.title = l === 'zh' ? '张宸恺 · 个人主页' : 'Chenkai Zhang · Portfolio';
+  if (remember) save('cz-lang', l);
+}
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.l, true)));
+const l0 = load('cz-lang');
+setLang(l0 === 'en' || l0 === 'zh' ? l0 : (/^zh/i.test(navigator.language || '') ? 'zh' : 'en'), false);
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap');
+let zTop = 10;
+document.querySelectorAll('.ph').forEach(ph => {
+  let sx = 0, sy = 0, bx = 0, by = 0, moved = false, down = false;
+  ph.addEventListener('pointerdown', e => {
+    down = true; moved = false; sx = e.clientX; sy = e.clientY;
+    bx = parseFloat(ph.style.getPropertyValue('--dx')) || 0; by = parseFloat(ph.style.getPropertyValue('--dy')) || 0;
+    ph.style.zIndex = ++zTop; ph.setPointerCapture(e.pointerId);
+  });
+  ph.addEventListener('pointermove', e => {
+    if (!down) return;
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (!moved && Math.hypot(dx, dy) > 6) { moved = true; ph.classList.add('drag'); }
+    if (moved) { ph.style.setProperty('--dx', (bx + dx) + 'px'); ph.style.setProperty('--dy', (by + dy) + 'px'); }
+  });
+  const end = () => { down = false; ph.classList.remove('drag'); };
+  ph.addEventListener('pointerup', end); ph.addEventListener('pointercancel', end);
+  ph.addEventListener('click', e => {
+    if (moved) { e.preventDefault(); moved = false; return; }
+    const img = ph.querySelector('img');
+    lbImg.src = img.src; lbImg.alt = img.alt; lbCap.textContent = '';
+    if (lb.showModal) lb.showModal();
+  });
+});
+document.getElementById('lb-x').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+}
+</script>
+</body>
+</html>
